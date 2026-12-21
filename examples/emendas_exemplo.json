@@ -1,0 +1,93 @@
+{
+    "_aviso": "DADOS FICT\u00cdCIOS DE EXEMPLO. Munic\u00edpios reais, mas autores, valores e objetos inventados apenas para demonstrar a ferramenta. N\u00e3o use para decis\u00f5es. Para dados reais, consulte o Portal da Transpar\u00eancia (veja o README).",
+    "emendas": [
+        {
+            "ano": 2026,
+            "area": "saude",
+            "autor": "Maria Exemplo (deputada federal fict\u00edcia)",
+            "municipio": "Petrolina",
+            "objeto": "Reforma e equipamentos para unidade b\u00e1sica de sa\u00fade do bairro (exemplo)",
+            "situacao": "pago",
+            "tipo": "emenda individual",
+            "uf": "PE",
+            "valor": 1250000.0
+        },
+        {
+            "ano": 2026,
+            "area": "infraestrutura",
+            "autor": "Jo\u00e3o Exemplo (senador fict\u00edcio)",
+            "municipio": "Petrolina",
+            "objeto": "Pavimenta\u00e7\u00e3o de vias urbanas em bairros perif\u00e9ricos (exemplo)",
+            "situacao": "empenhado",
+            "tipo": "emenda de bancada",
+            "uf": "PE",
+            "valor": 3000000.0
+        },
+        {
+            "ano": 2026,
+            "area": "educacao",
+            "autor": "Maria Exemplo (deputada federal fict\u00edcia)",
+            "municipio": "Petrolina",
+            "objeto": "\u00d4nibus escolar e kits de rob\u00f3tica para escolas municipais (exemplo)",
+            "situacao": "liquidado",
+            "tipo": "emenda individual",
+            "uf": "PE",
+            "valor": 480000.0
+        },
+        {
+            "ano": 2025,
+            "area": "assistencia_social",
+            "autor": "Ana Exemplo (deputada estadual fict\u00edcia)",
+            "municipio": "Petrolina",
+            "objeto": "Reforma do centro de refer\u00eancia de assist\u00eancia social (exemplo)",
+            "situacao": "a_pagar",
+            "tipo": "emenda individual",
+            "uf": "PE",
+            "valor": 350000.0
+        },
+        {
+            "ano": 2026,
+            "area": "saude",
+            "autor": "Jo\u00e3o Exemplo (senador fict\u00edcio)",
+            "municipio": "Juazeiro",
+            "objeto": "Ambul\u00e2ncias para a rede municipal de urg\u00eancia (exemplo)",
+            "situacao": "pago",
+            "tipo": "emenda de comiss\u00e3o",
+            "uf": "BA",
+            "valor": 900000.0
+        },
+        {
+            "ano": 2026,
+            "area": "agricultura",
+            "autor": "Carlos Exemplo (deputado federal fict\u00edcio)",
+            "municipio": "Juazeiro",
+            "objeto": "Tratores e implementos para agricultura familiar (exemplo)",
+            "situacao": "empenhado",
+            "tipo": "emenda individual",
+            "uf": "BA",
+            "valor": 620000.0
+        },
+        {
+            "ano": 2026,
+            "area": "esporte_e_lazer",
+            "autor": "Ana Exemplo (deputada estadual fict\u00edcia)",
+            "municipio": "Lagoa Grande",
+            "objeto": "Quadra poliesportiva coberta (exemplo)",
+            "situacao": "liquidado",
+            "tipo": "emenda individual",
+            "uf": "PE",
+            "valor": 750000.0
+        },
+        {
+            "ano": 2025,
+            "area": "cultura",
+            "autor": "Carlos Exemplo (deputado federal fict\u00edcio)",
+            "municipio": "Santa Maria da Boa Vista",
+            "objeto": "Festival municipal e reforma do centro cultural (exemplo)",
+            "situacao": "a_pagar",
+            "tipo": "emenda individual",
+            "uf": "PE",
+            "valor": 200000.0
+        }
+    ]
+}

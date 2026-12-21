@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Testes e cobertura
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Editores e sistema
+.vscode/
+.idea/
+.DS_Store
+
+# Segredos e dados locais (nunca versione chaves de API)
+.env
+*.local.json

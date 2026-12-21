@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "emenda-facil"
+version = "0.1.0"
+description = "Consulta emendas parlamentares por município e traduz em português simples: quanto veio, para quê, autor, área e situação do pagamento."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Jadson Alves" }]
+keywords = ["emendas parlamentares", "dados abertos", "transparência", "municípios", "Brasil"]
+# Sem dependências: só biblioteca padrão do Python.
+dependencies = []
+
+[project.scripts]
+emenda-facil = "emenda_facil.cli:main"
+
+[tool.setuptools]
+packages = ["emenda_facil"]
