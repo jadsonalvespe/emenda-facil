@@ -42,7 +42,7 @@ Não precisa instalar nada além do Python 3.10+: o projeto usa **só a
 biblioteca padrão**.
 
 ```bash
-git clone https://github.com/jadsonaalvees/emenda-facil.git
+git clone https://github.com/jadsonalvespe/emenda-facil.git
 cd emenda-facil
 python -m emenda_facil --help
 ```
